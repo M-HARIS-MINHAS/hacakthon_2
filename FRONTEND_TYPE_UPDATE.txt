@@ -1,0 +1,18 @@
+/**
+ * INSTRUCTIONS: Update your frontend/src/lib/types.ts file
+ * 
+ * Find the AuthResponse interface and update it to include user_id and email:
+ */
+
+export interface AuthResponse {
+  access_token: string;
+  token_type: string;
+  user_id: string;      // ADD THIS LINE
+  email: string;        // ADD THIS LINE
+}
+
+/**
+ * This will fix the TypeScript errors in:
+ * - frontend/src/app/auth/signin/page.tsx
+ * - frontend/src/app/auth/signup/page.tsx
+ */
