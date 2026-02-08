@@ -9,6 +9,8 @@ This is a todo application that transforms the console app to a web application 
 - PostgreSQL database (or Neon account)
 - Better Auth account (optional, can be self-hosted)
 
+- open project:[https://todo-app-amber-ten-88.vercel.app/]
+
 ## Setup Backend
 
 1. Navigate to the backend directory:
